@@ -4,4 +4,5 @@ jobs:
   ci:
     runs-on: ubuntu-latest
     steps:
-      - run: sleep 20
+      - uses: actions/checkout@v4
+      - run: bash test.sh
